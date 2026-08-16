@@ -4,11 +4,11 @@ Dive into the data job market! Focusing on data and business analyst roles, this
 SQL queries? Check them out here: [project_sql folder](/project_sql/)
 
 # Background
-Driven by a quest to navigate the data analyst job market more effectively, this project was born from a desire to pinpoint top-paid and in-demand skills, streamlining others work to find optimal jobs.
+Driven by a quest to navigate the data analyst job market more effectively, this project was born from a desire to pinpoint top-paid and in-demand skills, streamlining others' work to find optimal jobs.
 
 Data hails from the [SQL Course](https://lukebarousse.com/sql). It's packed with insights on job titles, salaries, locations, and essential skills.
 
-### The questions I wanted to answer through this SQL queries were:
+### The questions I wanted to answer through these SQL queries were:
 1. What are the top-paying data analyst jobs?
 2. What skills are required for these top-paying jobs?
 3. What skills are most in demand for data analysts?
@@ -16,17 +16,17 @@ Data hails from the [SQL Course](https://lukebarousse.com/sql). It's packed with
 5. What are the most optimal skills to learn? 
 
 # Tools I Used
-For this deep dive into the data and business analyst job marker, I harnessed the power of several key tools:
+For this deep dive into the data and business analyst job market, I harnessed the power of several key tools:
 
 - **SQL:** The backbone of this analysis, allowing me to query the database and unearth critical insights.
 - **PostgreSQL:** The chosen database management system, ideal for handling the job postings data.
 - **Visual Studio Code:** My go-to for database management and executing SQL queries.
-- **Git & GitHub:** Essential for version control and sharing this SQL scripts and analysis, ensuring collaboration and project tracking.
+- **Git & GitHub:** Essential for version control and sharing these SQL scripts and analysis, ensuring collaboration and project tracking.
 # The Analysis
-Each query for this project aimed at investigating spcific aspects of the data and business analyst job market. Here's how I approached each question:
+Each query for this project aimed at investigating specific aspects of the data and business analyst job market. Here's how I approached each question:
  
 ### 1. Top Paying Data and Business Analyst Jobs
-To identify the highest-paying roles, I filtered data and business analyst positions by average yearly salary and location, focusing on remote jobs. This query highlights the high paying opportunities in the field.
+To identify the highest-paying roles, I filtered data and business analyst positions by average yearly salary and location, focusing on remote jobs. This query highlights the high-paying opportunities in the field.
 
 ```sql
 SELECT
@@ -90,15 +90,15 @@ INNER JOIN skills_dim ON skills_job_dim.skill_id = skills_dim.skill_id
 ORDER BY
     salary_year_avg DESC
 ```
-Here's the breakdown of the most demanded skills for the top 10 highest paying data and business jobs in 2023:
+Here's the breakdown of the most demanded skills for the top 10 highest-paying data and business jobs in 2023:
 
 - **SQL, Python, and Tableau form the essential trio**, each appearing in 5 of the 6 top-paying postings analyzed — confirming that querying, scripting, and visualization are the baseline for high-paying analyst roles.
 - **Excel remains relevant even at senior levels**, appearing in half the postings, proving spreadsheet fluency hasn't been fully replaced by advanced BI tooling.
 - **Cloud and big-data skills (AWS, Azure, Databricks, Snowflake) appear but aren't universal** — each shows up in only one posting, making them differentiators rather than baseline requirements.
 
 ![Top Skills for Analyst Jobs 2023](assets\2_top_skills_analyst_jobs.png)
-*Bar graph visualizing the most in-demand skills for the top paying jobs for data and business analysts; Claude generated this graph from my SQL query results*
-### 3. In-Demand Skills for Data and Business Analyst
+*Bar graph visualizing the most in-demand skills for the top-paying jobs for data and business analysts; Claude generated this graph from my SQL query results*
+### 3. In-Demand Skills for Data and Business Analysts
 This query helped identify the skills most frequently requested in job postings, directing focus to areas with high demand.
 
 ```sql
@@ -150,7 +150,7 @@ ORDER BY
 LIMIT 25
 ```
 
-Here's the breakdown of the results for top paying skills for Data and Business Analysts in 2023:
+Here's the breakdown of the results for top-paying skills for Data and Business Analysts in 2023:
 - **Niche and specialized tools command the biggest premiums** — SVN ($246,586) and Solidity ($179,000) top the list by a large margin, suggesting that rare or blockchain-adjacent skills pay well precisely because few analysts have them, not because they're core to the role.
 - **AI/ML frameworks form a consistent mid-to-high tier** — DataRobot, Keras, PyTorch, Hugging Face, and TensorFlow all land between $120K–$155K, showing that machine learning proficiency is a reliable way to boost analyst earning potential.
 - **Data engineering and infrastructure skills round out the top 25** — Kafka, Airflow, Terraform, Cassandra, and PySpark ($113K–$126K) indicate that analysts who can handle data pipelines and infrastructure, not just analysis, are rewarded with higher pay.
@@ -233,11 +233,11 @@ Here's the breakdown of the most optimal skills for Data and Business Analysts i
 
 # What I Learned
 
-Through this course, I've learnead about a new SQL toolkit with some seriously amazing features:
+Through this course, I've learned about a new SQL toolkit with some seriously amazing features:
 
 - **Complex Query Development**: Enhanced my understanding of advanced SQL, expertly merging tables and utilizing WITH clauses for complex temporary table operations.
 - **Data Aggregation**: Gained confidence in using GROUP BY and made aggregate functions like COUNT() and AVG() my essential tools for data summarization.
-- **Analytical Expertise**: Enhanced my practical experience with SQL by solving questions through queries, and transforming these inquiries into actionable, insightful SQL statements.
+- **Analytical Expertise**: Enhanced my practical experience with SQL by solving questions through queries and transforming these inquiries into actionable, insightful SQL statements.
 
 # Conclusions
 
@@ -254,5 +254,5 @@ From the analysis, several insights emerged:
 
 5. **An effective skill-building strategy combines broad knowledge with selective specialization**. Skills in Python, Tableau, R, and SAS provide a strong general foundation, while acquiring proficiency in a cloud or data-warehouse tool like Databricks, Snowflake, or Azure can lead to higher-paying, data-engineering-related roles.
 
-### Closing Thoghts
+### Closing Thoughts
 This project enhanced and refreshed my knowledge of SQL while also providing a real-world application of these skills. It offered valuable insights into the data and business analyst job market. The findings from this analysis serve as a guide for prioritizing skill development and job search efforts. This exercise emphasized the importance of continuous learning and adapting to emerging trends in data analytics. I also noticed that if you're starting out or transitioning to this field, it may be more beneficial to begin with a general position, even if it's lower-paying, and work your way up to a more specialized and better-paying role over time.
