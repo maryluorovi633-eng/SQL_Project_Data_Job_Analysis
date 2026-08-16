@@ -54,7 +54,7 @@ Here's the breakdown of the top data and
 - **Leadership and specialized titles dominate the upper tier** — Director of Analytics (Meta, $336.5K), Associate Director of Data Insights (AT&T, $255.8K), and Lead Business Intelligence Engineer (Noom, $220K) all outpace standard analyst pay, showing that scope and seniority drive compensation more than the "Data Analyst" title alone.
 - **Big tech and consumer platforms lead on pay** — Meta, Uber, and Pinterest all appear among the top 10 remote postings, reinforcing that large tech companies remain the most lucrative employers for analyst talent even in fully remote roles.
 
-![Top Paying Roles](assets\1_top_paying_roles.png)
+![Top Paying Roles](assets/1_top_paying_roles.png)
 *Bar graph visualizing the salary for the top 10 salaries for data and business analysts; Claude generated this graph from my SQL query results*
 
 ### 2. Skills for Top Paying Jobs
@@ -96,7 +96,7 @@ Here's the breakdown of the most demanded skills for the top 10 highest-paying d
 - **Excel remains relevant even at senior levels**, appearing in half the postings, proving spreadsheet fluency hasn't been fully replaced by advanced BI tooling.
 - **Cloud and big-data skills (AWS, Azure, Databricks, Snowflake) appear but aren't universal** — each shows up in only one posting, making them differentiators rather than baseline requirements.
 
-![Top Skills for Analyst Jobs 2023](assets\2_top_skills_analyst_jobs.png)
+![Top Skills for Analyst Jobs 2023](assets/2_top_skills_analyst_jobs.png)
 *Bar graph visualizing the most in-demand skills for the top-paying jobs for data and business analysts; Claude generated this graph from my SQL query results*
 ### 3. In-Demand Skills for Data and Business Analysts
 This query helped identify the skills most frequently requested in job postings, directing focus to areas with high demand.
@@ -125,7 +125,7 @@ Here's the breakdown of the most demanded skills for data and business analysts 
 - **Excel still outranks Python in raw demand (5,594 vs. 4,876 postings)**, suggesting spreadsheet skills remain more broadly required than programming across the job market.
 - **Visualization tools split the remaining demand: Tableau (4,473) and Power BI (3,164) round out the top five**, showing employers value turning data into visual insights almost as much as querying it.
 
-![Overall Skill Demand 2023](assets\3_overall_skill_demand.png)
+![Overall Skill Demand 2023](assets/3_overall_skill_demand.png)
 *Bar graph visualizing the most in-demand skills for data and business analysts; Claude generated this graph from my SQL query results*
 
 ### 4. Skills Based on Salary
